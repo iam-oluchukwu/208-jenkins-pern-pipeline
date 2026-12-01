@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate*
+*.tfvars
+*.pem
+vault.yml
+pern/
+__pycache__/
